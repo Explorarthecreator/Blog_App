@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -132,5 +131,5 @@ branch_structure.json
 public/fonts/
 
 .gitignore
-temp_auto_push.bat
-temp_interactive_push.bat
+config.bat
+node_modules
